@@ -1,0 +1,51 @@
+{
+  "template_pdf_path": "templates/modelo_2paginas.pdf",
+  "front": {
+    "name": {
+      "x": 421.125,
+      "y": 312.0,
+      "font": "Times-Bold",
+      "size": 30
+    },
+    "details_box": {
+      "x": 90.0,
+      "y": 180.0,
+      "w": 662.0,
+      "h": 90.0,
+      "font": "Helvetica",
+      "size": 13,
+      "leading": 16
+    },
+    "code": {
+      "x": 220.0,
+      "y": 35.0,
+      "font": "Helvetica",
+      "size": 10
+    },
+    "url": {
+      "x": 90.0,
+      "y": 35.0,
+      "font": "Helvetica",
+      "size": 9
+    }
+  },
+  "back": {
+    "ementa_box": {
+      "x": 75.0,
+      "y": 120.0,
+      "w": 700.0,
+      "h": 380.0,
+      "font": "Helvetica",
+      "size": 12,
+      "leading": 14,
+      "min_size": 8
+    },
+    "code": {
+      "x": 220.0,
+      "y": 35.0,
+      "font": "Helvetica",
+      "size": 10
+    }
+
+  }
+}
